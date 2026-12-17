@@ -7,6 +7,8 @@ public class Timer : MonoBehaviour
 {
     Text timerText; 
     float elapsedTime;
+
+    public float tiempo;
     
     void Start()
     {
@@ -15,7 +17,9 @@ public class Timer : MonoBehaviour
 
     void Update()
     {
-        
+        tiempo += Time.deltaTime;
+        int time = (int)tiempo;
+        timerText.text = time.ToString();
     }
     
     
